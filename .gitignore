@@ -1,0 +1,10 @@
+# Built distribution files
+dist/
+build/
+# Environment files
+venv/
+# Python cache files
+__pycache__/
+*.pyc
+# OS generated files
+.DS_Store

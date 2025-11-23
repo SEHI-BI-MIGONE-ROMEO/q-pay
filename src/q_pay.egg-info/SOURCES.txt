@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+src/q_pay/__init__.py
+src/q_pay/hello.py
+src/q_pay.egg-info/PKG-INFO
+src/q_pay.egg-info/SOURCES.txt
+src/q_pay.egg-info/dependency_links.txt
+src/q_pay.egg-info/top_level.txt
